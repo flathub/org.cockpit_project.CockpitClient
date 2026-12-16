@@ -33,8 +33,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/cockpit-project/cockpit/releases/download/372/cockpit-372.tar.xz",
-          "sha256": "a74d28489341e880f73224174dd21e0b48ce7e78999801369855f74d6df4a53b"
+          "url": "https://github.com/cockpit-project/cockpit/releases/download/375/cockpit-375.tar.xz",
+          "sha256": "54dd59acf2183dd3e2f35c6417572d2aa68b4528b3c28aa91eb07da4def557bd"
         },
         {
           "type": "file",
@@ -51,8 +51,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/cockpit-project/cockpit-files/releases/download/47/cockpit-files-47.tar.xz",
-          "sha256": "f52cb03309b961b73bd83e5e7aec686ae36c1a320508f6e93521c138adf0828b"
+          "url": "https://github.com/cockpit-project/cockpit-files/releases/download/49/cockpit-files-49.tar.xz",
+          "sha256": "4c8732a2c652bc7b95fff3fbd8e6fe91298a2d7a8edbaa391eaf9e8362036839"
         }
       ]
     },
@@ -65,8 +65,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/cockpit-project/cockpit-machines/releases/download/360/cockpit-machines-360.tar.xz",
-          "sha256": "484bd4eeff29d237effcc31f8655981a104b09ff609036b0c68cc0573c673915"
+          "url": "https://github.com/cockpit-project/cockpit-machines/releases/download/362/cockpit-machines-362.tar.xz",
+          "sha256": "409ce3970e050fa650f5c590096e57e6b9b7a2142b7aead1b1c4e75f25e754cc"
         }
       ]
     },
@@ -93,8 +93,8 @@
       "sources": [
         {
           "type": "archive",
-          "url": "https://github.com/cockpit-project/cockpit-podman/releases/download/133/cockpit-podman-133.tar.xz",
-          "sha256": "099c78e7529add66b277c2ff877261f36dac4e57d088b265d2b721ccabbe342c"
+          "url": "https://github.com/cockpit-project/cockpit-podman/releases/download/135/cockpit-podman-135.tar.xz",
+          "sha256": "f2b288eceec8921f504bfb89b7cc1164cd04a1d6f8a05f0030633e83a6ed336d"
         }
       ]
     }

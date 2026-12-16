@@ -1,6 +1,15 @@
 <?xml version='1.0' encoding='utf-8'?>
 <component>
   <releases>
+    <release version="375" date="2026-12-16">
+      <url type="details">https://cockpit-project.org/blog/cockpit-375.html</url>
+      <description>
+        <p>Changes in Cockpit 375:</p>
+        <ul>
+          <li>Bug fixes and translation updates</li>
+        </ul>
+      </description>
+    </release>
     <release version="372" date="2026-11-10">
       <url type="details">https://cockpit-project.org/blog/cockpit-372.html</url>
       <description>
